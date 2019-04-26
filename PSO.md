@@ -154,4 +154,4 @@ Percebe-se o comportamento do gráfico bem semelhante à uma função exponencia
 
 
 # Referencia
-[Código fonte](https://ava.cefor.ifes.edu.br/pluginfile.php/297717/mod_resource/content/1/sbc_template_v03.pdf)
+[](https://ava.cefor.ifes.edu.br/pluginfile.php/297717/mod_resource/content/1/sbc_template_v03.pdf)
