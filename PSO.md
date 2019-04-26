@@ -154,4 +154,6 @@ Percebe-se o comportamento do gráfico bem semelhante à uma função exponencia
 
 
 # Referencia
-[](https://ava.cefor.ifes.edu.br/pluginfile.php/297717/mod_resource/content/1/sbc_template_v03.pdf)
+[Uma Análise da Otimização por Enxame de Partículas e suas Aplicações](https://ava.cefor.ifes.edu.br/pluginfile.php/297717/mod_resource/content/1/sbc_template_v03.pdf)
+
+[Especificação Trabalho 2](https://ava.cefor.ifes.edu.br/pluginfile.php/297712/mod_resource/content/2/Especificacao_trab2_PSO_2019_1.pdf)
