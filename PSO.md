@@ -106,23 +106,51 @@ Cálculo da velocidade da partícula para a próxima iteração, utilizando as c
 
 Para armazenar as melhores posições encontradas foi utilizado a estrutra de um dicionário:
 	
-	lst_gbest.append(gbest)
-        dic[k] = [lst_gbest[:]]
+		lst_gbest.append(gbest)
+		dic[k] = [lst_gbest[:]]
 
-**Buscando o nó objetivo** - Este loop percorre a lista aberta verificando o nó de menor custo e o adicionando na lista fechada. Após isso é feita a verificação se o nó em questão é o nó objetivo, se sim é retornada a lista dos nós que compõem o caminho, caso contrário o nó é expandido e é feito o cálculo dos custos de seus filhos, sendo o de menor custo adicionado na lista aberta e retornando ao início do loop.
 
+Finalmente a função para gerar o arquivo CSV:
+
+	def printPorColuna(dic):
+	    aux= ''
+	    lst = []
+	    for key in range(len(dic[0])):
+		aux += str(key)
+		for i in range(len(dic)):
+		    aux += "\t" + str(dic[i][key])
 		
+		lst.append(aux)
+		aux= ''            
+
+	    for valor in lst:
+		print(valor.replace('.', ','))
+	
 # Execução
 POWERSHELL
-COMANDO PARA RODAR MAIS DE UMA VEZ CONCATENANDO O ARQUIVO CSV
-for($i=0; $i -le 10; $i++){python .\PSO.py NUM >> NOME.csv}
+Comando para rodar mais de uma vez concatenando o arquivo csv:
 
-COMANDO PARA RODAR UMA VEZ
-python .\PSO.py NUM > NOME.csv
+	for($i=0; $i -le 10; $i++){python .\PSO.py NUM >> NOME.csv}
 
-ONDE:
- - NOME: NOME DO ARQUIVO QUE VOCÊ DESEJA
-- NUM: NÚMERO DE ITERAÇÕES
+Comando para executar apenas uma vez:
+
+	python .\PSO.py NUM > NOME.csv
+
+Onde:
+ - NOME: Nome do arquivo desejado
+- NUM: Número de iterações a serem realizadas (condição de parada).
+
+
+# Resultados
+Estes resultados foram obtidos após a execução por dez vezes seguidas do algoritmo. Os dados foram armazenados em arquivo csv e feito o cálculo da média, dos valores mínimos encontrados e do desvio padrão, gerando assim os gráficos abaixo.
+
+![20 iterações](https://raw.githubusercontent.com/ia-organization/PSO/master/Resultados/PSO20.png)
+
+![50 iterações](https://raw.githubusercontent.com/ia-organization/PSO/master/Resultados/PSO50.png)
+
+![100 iterações](https://raw.githubusercontent.com/ia-organization/PSO/master/Resultados/PSO100.png)
+
+
 
 # Referencia
 [Código fonte](https://ava.cefor.ifes.edu.br/pluginfile.php/297717/mod_resource/content/1/sbc_template_v03.pdf)
