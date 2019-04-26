@@ -136,6 +136,17 @@ Comando para executar apenas uma vez:
 
 	python .\PSO.py NUM > NOME.csv
 
+
+Terminal Linux
+Comando para rodar mais de uma vez concatenando o arquivo CSV
+
+	for i in $(seq 1 10); do python PSO.py NUM >> NOME.csv
+
+Comando para Executar apenas uma vez
+	
+	python PSO.py NUM > NOME.csv
+
+
 Onde:
  - NOME: Nome do arquivo desejado
 - NUM: Número de iterações a serem realizadas (condição de parada).
