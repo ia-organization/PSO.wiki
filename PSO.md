@@ -156,11 +156,14 @@ Onde:
 Estes resultados foram obtidos após a execução por dez vezes seguidas do algoritmo. Os dados foram armazenados em arquivo csv e feito o cálculo da média, dos valores mínimos encontrados e do desvio padrão, gerando assim os gráficos abaixo.
 
 ![20 iterações](https://github.com/ia-organization/PSO/blob/master/Resultados/graficoPSO20.JPG?raw=true)
+Minimo total = 0,000104929 (19ª iteração)
 
 ![50 iterações](https://github.com/ia-organization/PSO/blob/master/Resultados/graficoPSO50.JPG?raw=true)
+Minimo total = 0,0000000852944 = 8,52944E-08 (18ª iteração)
 
 ![100 iterações](https://github.com/ia-organization/PSO/blob/master/Resultados/graficoPSO100.JPG?raw=true)
-
+Minimo total = 0,000001355338191 = 1,36E-06  (81ª iteração)
+ 
 Percebe-se o comportamento do gráfico bem semelhante à uma função exponencial decrescente, a^x quando 0 < a < 1, entretanto, sem valores negativos para x, pois trata-se das iterações realizadas no algoritmo.
 
 
