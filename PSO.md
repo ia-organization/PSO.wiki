@@ -150,6 +150,7 @@ Estes resultados foram obtidos após a execução por dez vezes seguidas do algo
 
 ![100 iterações](https://raw.githubusercontent.com/ia-organization/PSO/master/Resultados/PSO100.png)
 
+Percebe-se o comportamento do gráfico bem semelhante à uma função exponencial decrescente, a^x quando 0 < a < 1, entretanto, sem valores negativos para x, pois trata-se das iterações realizadas no algoritmo.
 
 
 # Referencia
