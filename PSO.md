@@ -155,11 +155,11 @@ Onde:
 # Resultados
 Estes resultados foram obtidos após a execução por dez vezes seguidas do algoritmo. Os dados foram armazenados em arquivo csv e feito o cálculo da média, dos valores mínimos encontrados e do desvio padrão, gerando assim os gráficos abaixo.
 
-![20 iterações](https://raw.githubusercontent.com/ia-organization/PSO/master/Resultados/PSO20.png)
+![20 iterações](https://github.com/ia-organization/PSO/blob/master/Resultados/graficoPSO20.JPG?raw=true)
 
-![50 iterações](https://raw.githubusercontent.com/ia-organization/PSO/master/Resultados/PSO50.png)
+![50 iterações](https://github.com/ia-organization/PSO/blob/master/Resultados/graficoPSO50.JPG?raw=true)
 
-![100 iterações](https://raw.githubusercontent.com/ia-organization/PSO/master/Resultados/PSO100.png)
+![100 iterações](https://github.com/ia-organization/PSO/blob/master/Resultados/graficoPSO100.JPG?raw=true)
 
 Percebe-se o comportamento do gráfico bem semelhante à uma função exponencial decrescente, a^x quando 0 < a < 1, entretanto, sem valores negativos para x, pois trata-se das iterações realizadas no algoritmo.
 
