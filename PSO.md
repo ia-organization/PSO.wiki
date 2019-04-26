@@ -7,24 +7,37 @@ A seguir, uma breve explicação de como funciona o algoritmo.
 
 Aqui é criada a classe Particle que irá representar as partículas que possuem suas variáveis de velocidade(v1 e v2) e posição (x1 e x2): 
 
-	class Particle:`
-		def __init__(self, v1, v2, x1, x2, pBest = None):
+	class Pbest:
+		x1 = None
+		x2 = None
+		value = None
+
+	class Gbest:
+		x1 = 99999
+		x2 = 99999
+		value = 99999
+
+	class Particle:
+		def __init__(self, v1, v2, x1, x2):
 			self.v1  = v1
 			self.v2 = v2
 			self.x1 = x1
 			self.x2 = x2
-			self.pBest = pBest
+			self.pBest = Pbest()
 
 
 		def f6_Schaffer(self):
-        		return 0.5 + (math.sin(math.sqrt(self.x1**2 + self.x2**2))**2 - 0.5)/(1+ 0.001*(self.x1**2 + self.x2**2))**2
-
+			return 0.5 + (math.sin(math.sqrt(self.x1**2 + self.x2**2))**2 - 0.5)/(1+ 0.001*(self.x1**2 + self.x2**2))**2
 
 		def fPbest(self, fp):
-			if self.pBest == None:
-				self.pBest = fp
-			elif self.pBest > fp:
-				self.pBest = fp
+			if self.pBest.value == None:
+				self.pBest.value = fp
+				self.pBest.x1 = self.x1
+				self.pBest.x2 = self.x2
+			elif self.pBest.value > fp:
+				self.pBest.value = fp
+				self.pBest.x1 = self.x1
+				self.pBest.x2 = self.x2
 
 A função f6_Schaffer é a função de aptidão que corresponde à optimalidade da solução do problema. A função fPbest faz apenas a comparação entre as melhroes posições encontradas pelas partículas.
 
@@ -37,7 +50,7 @@ A função f6_Schaffer é a função de aptidão que corresponde à optimalidade
 	vMin = -15
 	
 	particle_list = []
-	gbest = 100000
+	gbest = Gbest()
 	#constantes de inércia
 	c1 = c2 = 2.05
 
@@ -62,14 +75,16 @@ Cada partícula tem calculada sua função de aptidão:
 
 Se o pBest da partícula for o melhor de todas as partículas, então é guardado como o gBest:
 
-	if particle_list[i].pBest < gbest:
-                gbest = particle_list[i].pBest
+	if particle_list[i].pBest.value < gbest.value:
+                gbest.value = particle_list[i].pBest.value
+                gbest.x1 = particle_list[i].pBest.x1
+                gbest.x2 = particle_list[i].pBest.x2
                 
 
 Cálculo da velocidade da partícula para a próxima iteração, utilizando as componentes cognitivas e sociais. Além disso é feita a atualização da velocidade e da posição considerando os limites do domínio:
 
-	particle_list[i].v1 = v1 + c1*r1*(particle_list[i].pBest - x1) + c2*r2*(gbest - x1)
-	particle_list[i].v2 = v2 + c1*r1*(particle_list[i].pBest - x2) + c2*r2*(gbest - x2)
+	particle_list[i].v1 = v1 + c1*r1*(particle_list[i].pBest.x1 - x1) + c2*r2*(gbest.x1 - x1)
+        particle_list[i].v2 = v2 + c1*r1*(particle_list[i].pBest.x2 - x2) + c2*r2*(gbest.x2 - x2)
 
 	# delimitação de velocidade entre -15 e 15
             if particle_list[i].v1 > vMax:
