@@ -121,7 +121,7 @@ Cálculo da velocidade da partícula para a próxima iteração, utilizando as c
 
 Para armazenar as melhores posições encontradas foi utilizado a estrutra de um dicionário:
 	
-		lst_gbest.append(gbest)
+		lst_gbest.append(gbest.value)
 		dic[k] = [lst_gbest[:]]
 
 
