@@ -173,14 +173,17 @@ Estes resultados foram obtidos após a execução por dez vezes seguidas do algo
 ![20 iterações](https://github.com/ia-organization/PSO/blob/master/Resultados/graficoPSO20.JPG?raw=true)
 
 Minimo total = 0,009720362
+Média = 0,097152563
 
 ![50 iterações](https://github.com/ia-organization/PSO/blob/master/Resultados/graficoPSO50.JPG?raw=true)
 
 Minimo total = 0,000389762
+Média = 0,041195202
 
 ![100 iterações](https://github.com/ia-organization/PSO/blob/master/Resultados/graficoPSO100.JPG?raw=true)
 
 Minimo total = 0,008288455
+Média = 0,032103717
  
 Percebe-se o comportamento do gráfico bem semelhante à uma função exponencial decrescente, a^x quando 0 < a < 1, entretanto, sem valores negativos para x, pois trata-se das iterações realizadas no algoritmo.
 
